@@ -1,0 +1,45 @@
+# Microsoft Foundry SDK
+azure-ai-projects
+azure-core
+
+openai>=3.0.0
+
+# Azure authentication
+azure-identity
+azure-core
+
+# Azure AI Search
+azure-search-documents
+
+# Azure Blob Storage
+azure-storage-blob
+
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Configuration
+pyyaml
+python-dotenv
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+asyncpg
+
+# PDF processing
+pypdf
+
+# Logging
+structlog
+
+# HTTP
+httpx
+
+# Application utilities
+tenacity
+
+azure-ai-projects
+debugpy

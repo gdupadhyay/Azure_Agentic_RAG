@@ -1,0 +1,10 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+FOUNDRY_PROJECT_ENDPOINT = os.environ["FOUNDRY_PROJECT_ENDPOINT"]
+FOUNDRY_MODEL_DEPLOYMENT = os.environ["FOUNDRY_MODEL_DEPLOYMENT"]
+AZURE_SEARCH_ENDPOINT = os.environ["AZURE_SEARCH_ENDPOINT"]
+AZURE_SEARCH_INDEX = os.environ["AZURE_SEARCH_INDEX"]
+
